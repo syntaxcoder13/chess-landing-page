@@ -8,8 +8,6 @@ It allows users to learn from grandmasters, analyze their games using AI, and co
 
 ---
 
-## 🌐 Live Demo  
-[🔗 View Live Project](#) *(Add your deployed site link here – GitHub Pages / Netlify / Vercel)*
 
 ---
 
